@@ -1,1 +1,1 @@
-NPM 2505060006 | SEED 60006 | VARIAN pertanyaan bisnis = 0
+NPM 2505060006 | SEED 60006 | VARIAN pertanyaan bisnis = 0 | Repo https://github.com/vandrasmb/proyek_akhir
